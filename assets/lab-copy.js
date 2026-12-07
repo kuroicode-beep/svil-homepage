@@ -1,6 +1,56 @@
 // 홈페이지와 안내 페이지의 공통 문구 및 표시 설정
 const labLanguages=["ko","en","ja","zh","vi"];
 const labCopy={
+ "labProjects": [
+  "연구소 프로젝트",
+  "Lab projects",
+  "研究所のプロジェクト",
+  "研究所项目",
+  "Dự án của phòng nghiên cứu"
+ ],
+ "sawLabel": [
+  "Windows · 로컬 제작 도구",
+  "Windows · Local production tool",
+  "Windows · ローカル制作ツール",
+  "Windows · 本地创作工具",
+  "Windows · Công cụ sáng tạo cục bộ"
+ ],
+ "sawDesc": [
+  "연구소 PC에서 글을 이미지로 만들고, 영상·내레이션·배경음악을 제작하는 도구입니다. 작업을 예약하거나 대기열에 넣고, 진행 상태와 결과물을 한곳에서 확인합니다.",
+  "On the lab’s PC, this tool turns text into images and produces video, narration and background music. It lets the team schedule or queue jobs and review their progress and output in one place.",
+  "研究所のPCで文章から画像を生成し、映像・ナレーション・BGMを制作します。作業の予約やキューへの追加、進捗と成果物の確認ができます。",
+  "这套工具在研究所的电脑上根据文字生成图像，并制作视频、旁白和背景音乐。可以预约任务或加入队列，集中查看进度和成果。",
+  "Công cụ chạy trên máy tính của phòng nghiên cứu để tạo ảnh từ văn bản, làm video, lời thuyết minh và nhạc nền. Người dùng có thể lên lịch, xếp hàng tác vụ và xem tiến độ cùng kết quả tại một nơi."
+ ],
+ "eduName": [
+  "AI 교육 센터",
+  "AI Education Center",
+  "AI教育センター",
+  "AI 教育中心",
+  "Trung tâm giáo dục AI"
+ ],
+ "eduLabel": [
+  "빛의 동행 자원봉사",
+  "Bit-ui Donghaeng volunteer project",
+  "빛의 동행 ボランティア",
+  "빛의 동행 志愿服务",
+  "Dự án tình nguyện 빛의 동행"
+ ],
+ "eduDesc": [
+  "시각장애인을 위한 AI 학습 프로젝트입니다. 웹에서 AI 이해, 질문 만들기, 답변 확인을 다룬 예시 수업 3개를 글로 읽거나 기기 음성으로 들을 수 있습니다. 수업 내용을 다시 듣고 연습하는 안드로이드 앱은 준비 중입니다.",
+  "An AI learning project for blind and low-vision learners. Three web lessons cover understanding AI, asking questions and checking answers. Read the scripts or listen using your device’s voice. An Android app for replaying lessons and practising is being planned.",
+  "視覚障害のある人のためのAI学習プロジェクトです。AIの基本、質問の作り方、回答の確かめ方を扱う3つの体験教材を、ウェブで読んだり端末の音声で聴いたりできます。復習と練習のためのAndroidアプリは準備中です。",
+  "这是面向视障学习者的 AI 学习项目。网站提供三节体验课，介绍如何理解 AI、提出问题和核对回答，可阅读文字或用设备语音收听。用于重听和练习的安卓应用正在筹备中。",
+  "Dự án học AI dành cho người khiếm thị. Ba bài học mẫu trên web hướng dẫn tìm hiểu AI, đặt câu hỏi và kiểm tra câu trả lời. Có thể đọc văn bản hoặc nghe bằng giọng đọc của thiết bị. Ứng dụng Android để nghe lại và luyện tập đang được lên kế hoạch."
+ ],
+ "eduVisit": [
+  "교육센터 체험 수업 보기",
+  "Explore the center’s sample lessons",
+  "体験レッスンを見る",
+  "查看体验课程",
+  "Xem các bài học mẫu"
+ ]
+,
  "headline": [
   "읽고, 듣고,\n직접 만들도록.",
   "Read, listen,\nand create.",
