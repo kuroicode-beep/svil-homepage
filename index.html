@@ -604,6 +604,7 @@
             .hero-btns { width: 100%; }
         }
     </style>
+<link rel="stylesheet" href="assets/lab.css">
 </head>
 <body>
     <a class="skip-link" href="#main" data-i18n="skip_link">본문 바로가기</a>
@@ -614,10 +615,10 @@
         <div class="nav-inner">
             <a href="#main" class="nav-logo"><img src="./assets/svil-logo.svg" alt="" width="34" height="34" style="margin-right:10px;">SVIL</a>
             <ul class="nav-links">
-                <li><a href="#about" data-i18n="nav_about">소개</a></li>
-                <li><a href="#research" data-i18n="nav_research">연구 분야</a></li>
                 <li><a href="#projects" data-i18n="nav_projects">프로젝트</a></li>
                 <li><a href="#content" data-i18n="nav_content">콘텐츠</a></li>
+                <li><a href="#about" data-i18n="nav_about">소개</a></li>
+                <li><a href="#research" data-i18n="nav_research">연구 분야</a></li>
                 <li><a href="#notice" data-i18n="nav_notice">공지</a></li>
                 <li><a href="#contact" data-i18n="nav_contact">문의</a></li>
             </ul>
@@ -644,24 +645,11 @@
         </div>
     </nav>
 
-    <main id="main">
-        <!-- ── Hero ── -->
-        <div class="wrap">
-            <section class="hero" aria-labelledby="hero-slogan">
-                <p class="hero-brand-full">Singularity Visual Intelligence Lab</p>
-                <h1 class="hero-slogan" id="hero-slogan">Accessibility creates possibility.</h1>
-                <div class="hero-sub">
-                    <p data-i18n="hero_sub">접근 가능한 도구만 있다면 저시력 시각장애인도 무엇이든 만들 수 있습니다. SVIL은 시각적 제약을 넘어 잠재력을 발현할 수 있는 기술과 환경을 연구합니다.</p>
-                </div>
-                <div class="hero-btns">
-                    <a href="#projects" class="btn btn-primary" data-i18n="btn_projects">프로젝트 보기</a>
-                    <a href="https://www.youtube.com/@SVIL-LAB" target="_blank" rel="noopener noreferrer" class="btn btn-outline">YouTube</a>
-                    <a href="https://blog.svil.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="btn_blog">블로그</a>
-                </div>
-            </section>
-        </div>
-
-        <!-- ── About ── -->
+    <main id="main" tabindex="-1">
+        <div class="wrap"><section class="hero lab-hero" aria-labelledby="hero-slogan"><div><p class="hero-brand-full">SVIL · Singularity Visual Intelligence Lab</p><h1 class="hero-slogan" id="hero-slogan" data-copy="headline">읽고, 듣고,
+직접 만들도록.</h1><div class="hero-sub"><p data-copy="intro">SVIL은 저시력 사용자를 위한 도구와 AI 교육 콘텐츠를 만드는 1인 독립 연구소입니다.</p></div><div class="hero-btns"><a class="btn btn-primary" href="#projects"><span data-copy="guide">프로젝트 안내</span> ↓</a><a class="btn btn-outline" href="#content"><span data-copy="nav_content">콘텐츠</span></a></div></div><figure class="lab-figure"><img alt="" src="assets/research-field.svg" width="500" height="285"><figcaption lang="en">Accessibility creates possibility.</figcaption></figure></section></div><div class="wrap" id="projects"><section class="block"><p class="section-label" aria-hidden="true">01 / DIRECTORY</p><h2 class="section-title" data-copy="guide">프로젝트 안내</h2><div class="lab-cards"><a class="lab-card" href="accessibility.html"><span class="guide-index" aria-hidden="true">01</span><h3 data-copy="a">저시력 접근성 도구</h3><p data-copy="ad">소리 장치와 창을 키보드로 바꾸고, 가사와 게임 화면을 편하게 읽습니다.</p><strong><span data-copy="browse">안내 보기</span> →</strong></a>
+<a class="lab-card" href="txt-family.html"><span class="guide-index" aria-hidden="true">02</span><h3 data-copy="b">TXT 패밀리</h3><p data-copy="bd">내 컴퓨터에 남긴 일기·문서·AI 대화를 모으고, 찾아보고, 서로 연결합니다.</p><strong><span data-copy="browse">안내 보기</span> →</strong></a>
+<a class="lab-card" href="learning.html"><span class="guide-index" aria-hidden="true">03</span><h3 data-copy="c">연구와 교육 콘텐츠</h3><p data-copy="cd">AI 기초 강의부터 접근성 연구와 창작 기록까지, 글과 영상으로 살펴봅니다.</p><strong><span data-copy="browse">안내 보기</span> →</strong></a></div><details class="lab-details"><summary>Tether</summary><p data-i18n="p_tether_desc">둘만 쓰는 커플 전용 PWA. 채팅·기록을 하나의 사적인 공간에 담습니다.</p><a href="https://tether-d1dab.web.app/">Tether</a></details><details class="lab-details"><summary><span data-copy="prior">2026년 8월 연구 기획</span></summary><ul><li data-i18n="wip1_name">시각장애인 복지·정책·정보 앱</li><li data-i18n="wip2_name">저시력자 교육 콘텐츠 TTS·영상 모바일 앱</li></ul></details></section></div><div class="wrap" id="content"><section class="block"><p class="section-label" aria-hidden="true">02 / LIBRARY</p><h2 class="section-title" data-copy="c">연구와 교육 콘텐츠</h2><p data-copy="cd">AI 기초 강의부터 접근성 연구와 창작 기록까지, 글과 영상으로 살펴봅니다.</p><div class="resource-links"><a href="https://blog.svil.dev/#post-list"><span data-copy="read">글로 읽기</span></a><a href="https://www.youtube.com/@SVIL-LAB/playlists"><span data-copy="watch">영상으로 보기</span></a><a href="learning.html"><span data-copy="browse">안내 보기</span></a></div></section></div><!-- ── About ── -->
         <div class="wrap" id="about">
             <section class="block">
                 <p class="section-label">About</p>
@@ -682,235 +670,36 @@
                 <p class="section-desc" data-i18n="research_desc">SVIL의 다섯 가지 핵심 연구 분야입니다.</p>
                 <div class="grid">
                     <div class="card">
-                        <div class="card-icon" aria-hidden="true">🧩</div>
+                        <div class="card-icon" aria-hidden="true">01</div>
                         <h3 class="card-title" data-i18n="r1_title">저시력자 앱 개발</h3>
                         <p class="card-desc" data-i18n="r1_desc">고대비·큰 글씨·키보드 우선 원칙으로 저시력 사용자가 실제로 쓸 수 있는 앱을 만듭니다.</p>
-                        <div class="chip-row">
-                            <a class="chip" href="#projects" data-i18n="chip_projects">프로젝트 보기</a>
-                            <a class="chip" href="https://www.youtube.com/playlist?list=PLc0q-VzJxDEI" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_playlist">재생목록</span>&nbsp;· SVIL 앱 소개</a>
-                        </div>
+                        
                     </div>
                     <div class="card">
-                        <div class="card-icon" aria-hidden="true">⚙️</div>
+                        <div class="card-icon" aria-hidden="true">02</div>
                         <h3 class="card-title" data-i18n="r2_title">워크플로우 개발</h3>
                         <p class="card-desc" data-i18n="r2_desc">AI 에이전트 협업, 로컬 AI 파이프라인 등 1인 연구소를 굴리는 작업 방식 자체를 설계하고 공유합니다.</p>
-                        <div class="chip-row">
-                            <a class="chip" href="https://www.youtube.com/playlist?list=PLQAJd0ZswpdE" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_playlist">재생목록</span>&nbsp;· AI 활용 &amp; 개발 워크플로우</a>
-                            <a class="chip" href="https://github.com/kuroicode-beep" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
+                        
                     </div>
                     <div class="card">
-                        <div class="card-icon" aria-hidden="true">🎬</div>
+                        <div class="card-icon" aria-hidden="true">03</div>
                         <h3 class="card-title" data-i18n="r3_title">저시력자용 콘텐츠 개발</h3>
                         <p class="card-desc" data-i18n="r3_desc">저시력 관점의 영상·글·창작 콘텐츠를 만들고, 기술과 저시력 경험을 잇는 문화 작업을 지속합니다.</p>
-                        <div class="chip-row">
-                            <a class="chip" href="https://www.youtube.com/@SVIL-LAB" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_channel">유튜브 채널</span></a>
-                            <a class="chip" href="https://www.youtube.com/playlist?list=PLOG0Nnd-DxGk" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_playlist">재생목록</span>&nbsp;· 저시력 접근성 이야기</a>
-                            <a class="chip" href="https://blog.svil.dev/" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_blog">블로그</span></a>
-                        </div>
+                        
                     </div>
                     <div class="card">
-                        <div class="card-icon" aria-hidden="true">🔬</div>
+                        <div class="card-icon" aria-hidden="true">04</div>
                         <h3 class="card-title" data-i18n="r4_title">시각장애 관련 연구</h3>
                         <p class="card-desc" data-i18n="r4_desc">시력 저하 이후의 뇌가소성과 인지 변화, AI 활용과 인지 확장의 관계를 자기 관찰 기반으로 탐구합니다.</p>
-                        <div class="chip-row">
-                            <a class="chip" href="https://www.youtube.com/playlist?list=PLbQFvYl3LyCQ" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_playlist">재생목록</span>&nbsp;· 과학 &amp; SVIL 연구노트</a>
-                        </div>
+                        
                     </div>
                     <div class="card">
-                        <div class="card-icon" aria-hidden="true">📚</div>
+                        <div class="card-icon" aria-hidden="true">05</div>
                         <h3 class="card-title" data-i18n="r5_title">교육 커리큘럼</h3>
                         <p class="card-desc" data-i18n="r5_desc">저시력자를 위한 AI 활용 교육 커리큘럼을 만들어 블로그와 유튜브로 연재합니다.</p>
-                        <div class="chip-row">
-                            <a class="chip" href="https://www.youtube.com/playlist?list=PLKbdnXx9kheI" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_playlist">재생목록</span>&nbsp;· AI 기초 및 활용</a>
-                            <a class="chip" href="https://www.youtube.com/playlist?list=PLJrLx2NwWmAQ" target="_blank" rel="noopener noreferrer"><span data-i18n="lbl_playlist">재생목록</span>&nbsp;· 클로드 기초 및 활용</a>
-                        </div>
+                        
                     </div>
                 </div>
-            </section>
-        </div>
-
-        <!-- ── Projects ── -->
-        <div class="wrap" id="projects">
-            <section class="block">
-                <p class="section-label">Projects</p>
-                <h2 class="section-title" data-i18n="proj_title">프로젝트</h2>
-                <p class="section-desc" data-i18n="proj_desc">SVIL이 만들고 운영하는 도구들입니다. 랜딩페이지와 GitHub에서 바로 확인할 수 있습니다.</p>
-
-                <div class="proj-group">
-                    <h3 class="proj-group-title" data-i18n="g1_title">저시력 접근성 도구</h3>
-                    <div class="grid">
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name">Audio Hotkeys</h4>
-                                <span class="proj-ver">v1.6.0</span>
-                                <span class="badge badge-dl" data-i18n="badge_dl">다운로드</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="p_ah_desc">오디오 입·출력 장치와 볼륨 스냅샷을 단축키 한 번으로 전환하는 Windows 트레이 앱.</p>
-                            <div class="chip-row">
-                                <a class="chip" href="https://kuroicode-beep.github.io/audio-hotkeys/" target="_blank" rel="noopener noreferrer" data-i18n="lbl_landing">배포페이지</a>
-                                <a class="chip" href="https://github.com/kuroicode-beep/audio-hotkeys" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name">Smart Alt-Tab</h4>
-                                <span class="proj-ver">v0.5.0</span>
-                                <span class="badge badge-dl" data-i18n="badge_intro">소개 페이지</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="p_sat_desc">Windows Alt+Tab을 대체하는 저시력 친화 창 전환기. 큰 글씨·고대비로 열린 창을 보여줍니다.</p>
-                            <div class="chip-row">
-                                <a class="chip" href="https://kuroicode-beep.github.io/smart-alt-tab/" target="_blank" rel="noopener noreferrer" data-i18n="lbl_landing">배포페이지</a>
-                                <a class="chip" href="https://github.com/kuroicode-beep/smart-alt-tab" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="proj-group">
-                    <h3 class="proj-group-title" data-i18n="g2_title">저시력 문화·취미 앱</h3>
-                    <div class="grid">
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name">SingPromfter</h4>
-                                <span class="proj-ver">v3.17.0</span>
-                                <span class="badge badge-dl" data-i18n="badge_dl">다운로드</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="p_sp_desc">MR과 함께 가사를 크게 보여주는 저시력 가사 프롬프터 + 보컬 트레이닝 데스크톱 앱.</p>
-                            <div class="chip-row">
-                                <a class="chip" href="https://kuroicode-beep.github.io/SingPromfter/" target="_blank" rel="noopener noreferrer" data-i18n="lbl_landing">배포페이지</a>
-                                <a class="chip" href="https://github.com/kuroicode-beep/SingPromfter" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name">SVIL Tarot</h4>
-                                <span class="proj-ver">v1.3.0</span>
-                                <span class="badge badge-live" data-i18n="badge_live">바로 사용</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="p_tarot_desc">저시력 친화 타로 학습·실전·AI 리딩 웹앱. 설치 없이 브라우저에서 바로 사용합니다.</p>
-                            <div class="chip-row">
-                                <a class="chip" href="https://kuroicode-beep.github.io/SVIL-Tarot/" target="_blank" rel="noopener noreferrer" data-i18n="lbl_use">바로 사용</a>
-                                <a class="chip" href="https://github.com/kuroicode-beep/SVIL-Tarot" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name">SVIL Baduk</h4>
-                                <span class="proj-ver">v0.8.0</span>
-                                <span class="badge badge-dl" data-i18n="badge_dev">개발 진행</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="p_baduk_desc">저시력 고대비 바둑. 배우기·혼자 두기(AI)·P2P 멀티 대국을 지원합니다.</p>
-                            <div class="chip-row">
-                                <a class="chip" href="https://github.com/kuroicode-beep/svil-baduk" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="proj-group">
-                    <h3 class="proj-group-title" data-i18n="g3_title">TXT 패밀리 — 개인 지능 생태계</h3>
-                    <div class="proj-card">
-                        <p class="proj-desc" data-i18n="txt_desc">
-                            로컬 우선(Local-first) 개인 지능 생태계입니다. 기억을 담는 세 축(일기·문서·AI 대화)을 만들고,
-                            그것을 보고(시각화), 잇는(연결·생성) 구조로 이어집니다. 여덟 개 앱이 로컬 레지스트리로 서로를
-                            발견하고 연동되는 하나의 제품군입니다.
-                        </p>
-                        <p class="txt-flow">
-                            <span data-i18n="txt_axis">기억 3축</span> (TXTDiary · TXTBrain · TXTAIMemory)
-                            → <b><span data-i18n="txt_view">보기</span></b> (TXTSpace)
-                            → <b><span data-i18n="txt_link">잇기</span></b> (TXTMyWorld)
-                            &nbsp;+&nbsp; <span data-i18n="txt_util">수집·통합</span> (TXTDrop · TXTTray)
-                        </p>
-                        <ul class="txt-apps">
-                            <li>TXTDiary</li>
-                            <li><a href="https://kuroicode-beep.github.io/TXTBrain-homepage/" target="_blank" rel="noopener noreferrer">TXTBrain ↗</a></li>
-                            <li>TXTAIMemory</li>
-                            <li>TXTSpace</li>
-                            <li><a href="https://github.com/kuroicode-beep/TXTMyWorld" target="_blank" rel="noopener noreferrer">TXTMyWorld ↗</a></li>
-                            <li><a href="https://github.com/kuroicode-beep/TXTDrop" target="_blank" rel="noopener noreferrer">TXTDrop ↗</a></li>
-                            <li>TXTTray</li>
-                            <li>TXTPromfter</li>
-                        </ul>
-                        <div class="chip-row">
-                            <a class="chip" href="https://kuroicode-beep.github.io/TXTBrain-homepage/" target="_blank" rel="noopener noreferrer">TXTBrain <span data-i18n="lbl_landing_in">랜딩페이지</span></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="proj-group">
-                    <h3 class="proj-group-title" data-i18n="g4_title">그 외 프로젝트</h3>
-                    <div class="grid">
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name">Tether</h4>
-                                <span class="badge badge-live" data-i18n="badge_live">바로 사용</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="p_tether_desc">둘만 쓰는 커플 전용 PWA. 채팅·기록을 하나의 사적인 공간에 담습니다.</p>
-                            <div class="chip-row">
-                                <a class="chip" href="https://tether-d1dab.web.app/" target="_blank" rel="noopener noreferrer" data-i18n="lbl_use">바로 사용</a>
-                                <a class="chip" href="https://github.com/kuroicode-beep/tether" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="proj-group">
-                    <h3 class="proj-group-title" data-i18n="g5_title">진행 중인 프로젝트</h3>
-                    <div class="grid">
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name" data-i18n="wip1_name">시각장애인 복지·정책·정보 앱</h4>
-                                <span class="badge badge-wip" data-i18n="badge_wip">개발 중</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="wip1_desc">시각장애인에게 필요한 복지 제도·정책·생활 정보를 접근성 있게 모아 전하는 앱을 준비하고 있습니다.</p>
-                        </div>
-                        <div class="proj-card">
-                            <div class="proj-head">
-                                <h4 class="proj-name" data-i18n="wip2_name">저시력자 교육 콘텐츠 TTS·영상 모바일 앱</h4>
-                                <span class="badge badge-wip" data-i18n="badge_wip">개발 중</span>
-                            </div>
-                            <p class="proj-desc" data-i18n="wip2_desc">교육 콘텐츠를 TTS 음성과 영상으로 듣고 볼 수 있는 저시력자용 모바일 앱을 준비하고 있습니다.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <!-- ── Content ── -->
-        <div class="wrap" id="content">
-            <section class="block">
-                <p class="section-label">Content</p>
-                <h2 class="section-title" data-i18n="content_title">콘텐츠</h2>
-                <p class="section-desc" data-i18n="content_desc">유튜브 채널과 블로그에서 SVIL의 기록을 만날 수 있습니다.</p>
-
-                <div class="yt-card">
-                    <div style="flex:1;min-width:220px;">
-                        <p class="yt-name">SVIL 시각지능 연구소</p>
-                        <p class="yt-stat" data-i18n="yt_stat">유튜브 · 영상 95개 · 재생목록 8개</p>
-                    </div>
-                    <a class="btn btn-primary" href="https://www.youtube.com/@SVIL-LAB" target="_blank" rel="noopener noreferrer" data-i18n="yt_visit">채널 방문</a>
-                </div>
-
-                <h3 class="sub-heading" data-i18n="pl_heading">재생목록</h3>
-                <div class="pl-grid">
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLSiyi3Do6JI0" target="_blank" rel="noopener noreferrer"><span>AI 뉴스</span><span class="pl-count">68</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLKbdnXx9kheI" target="_blank" rel="noopener noreferrer"><span>AI 기초 및 활용</span><span class="pl-count">15</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLS9M1KpcGRlo" target="_blank" rel="noopener noreferrer"><span>심층분석</span><span class="pl-count">7</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLJrLx2NwWmAQ" target="_blank" rel="noopener noreferrer"><span>클로드 기초 및 활용</span><span class="pl-count">6</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLQAJd0ZswpdE" target="_blank" rel="noopener noreferrer"><span>AI 활용 &amp; 개발 워크플로우</span><span class="pl-count">5</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLc0q-VzJxDEI" target="_blank" rel="noopener noreferrer"><span>SVIL 앱 소개</span><span class="pl-count">4</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLOG0Nnd-DxGk" target="_blank" rel="noopener noreferrer"><span>저시력 접근성 이야기</span><span class="pl-count">4</span></a>
-                    <a class="pl-item" href="https://www.youtube.com/playlist?list=PLbQFvYl3LyCQ" target="_blank" rel="noopener noreferrer"><span>과학 &amp; SVIL 연구노트</span><span class="pl-count">2</span></a>
-                </div>
-
-                <h3 class="sub-heading" data-i18n="blog_heading">블로그 최신 글</h3>
-                <div class="blog-list">
-                    <a class="blog-item" href="https://blog.svil.dev/jeosiryeogeul-wihan-noraebang-peurompeuteo-singpromfterreul-sogaehabnida/" target="_blank" rel="noopener noreferrer">저시력을 위한 노래방 프롬프터, SingPromfter를 소개합니다</a>
-                    <a class="blog-item" href="https://blog.svil.dev/dulman-sseuneun-keopeul-jeonyong-aebeul-mandeuleossseubnida-tether-sogae/" target="_blank" rel="noopener noreferrer">둘만 쓰는 커플 전용 앱을 만들었습니다 — Tether 소개</a>
-                    <a class="blog-item" href="https://blog.svil.dev/keulrodeu-gico-mic-hwalyong-38hoe-anjeonhage-orae-sseugi-38hoereul-macimyeo/" target="_blank" rel="noopener noreferrer">클로드 기초 및 활용 38회: 안전하게 오래 쓰기 — 38회를 마치며</a>
-                </div>
-                <a class="chip" href="https://blog.svil.dev/" target="_blank" rel="noopener noreferrer" data-i18n="blog_more">블로그 전체 보기</a>
             </section>
         </div>
 
@@ -980,7 +769,8 @@
         </div>
     </footer>
 
-    <script>
+    <script src="assets/lab-copy.js"></script>
+<script>
         /* ── 연동 설정 (백엔드·Ghost 키 발급 후 채움 — 비어 있으면 정적 폴백으로 동작) ── */
         const API_BASE = "https://svil-home-api-production.up.railway.app"; // svil-home-api (Railway)
         const GHOST_URL = "https://blog.svil.dev";
@@ -1331,12 +1121,15 @@
                 : I18N.en[key];
         }
         function applyLang() {
+            window.applyLabCopy(curLang);
             document.documentElement.lang = curLang;
             document.querySelectorAll("[data-i18n]").forEach(el => {
                 const v = t(el.getAttribute("data-i18n"));
                 if (v !== undefined) el.innerHTML = v;
             });
             document.getElementById("lang-select").value = curLang;
+            document.getElementById("fs-group").setAttribute("aria-label",window.labText("sizes",curLang));
+            document.querySelectorAll("[data-fs]").forEach(b=>b.setAttribute("aria-label",window.labText("sizes",curLang)+" "+b.dataset.fs+" px"));
         }
         document.getElementById("lang-select").addEventListener("change", e => {
             curLang = e.target.value;
@@ -1470,7 +1263,9 @@
         /* ── 뉴런 네트워크 배경 (accent 토큰 색, 항상 애니메이션 — 소장님 지정 2026-08-06) ── */
         (function () {
             const canvas = document.getElementById("bg-canvas");
+            if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
             const ctx = canvas.getContext("2d");
+            if (!ctx) return;
             const accent = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#7ec8ff";
             const rgb = (() => {
                 const n = parseInt(accent.slice(1), 16);
