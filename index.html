@@ -835,7 +835,8 @@
         </div>
     </footer>
 
-    <script src="assets/lab-copy.js?v=20261230"></script>
+    <script src="assets/language.js?v=20270103"></script>
+<script src="assets/lab-copy.js?v=20270103"></script>
 <script>
         /* ── 연동 설정 (백엔드·Ghost 키 발급 후 채움 — 비어 있으면 정적 폴백으로 동작) ── */
         const API_BASE = "https://svil-home-api-production.up.railway.app"; // svil-home-api (Railway)
@@ -1178,8 +1179,7 @@
             }
         };
 
-        let curLang = localStorage.getItem("site-lang") || "ko";
-        if (!I18N[curLang]) curLang = "ko";
+        let curLang = window.svilLanguage.get();
 
         function t(key) {
             return (I18N[curLang] && I18N[curLang][key] !== undefined)
@@ -1198,10 +1198,7 @@
             document.querySelectorAll("[data-fs]").forEach(b=>b.setAttribute("aria-label",window.labText("sizes",curLang)+" "+b.dataset.fs+" px"));
         }
         document.getElementById("lang-select").addEventListener("change", e => {
-            curLang = e.target.value;
-            localStorage.setItem("site-lang", curLang);
-            applyLang();
-            renderNotices(lastNoticeState);
+            window.svilLanguage.choose(e.target.value);
         });
 
         /* ── 가독성(글자 크기) 3단계 ── */
@@ -1211,10 +1208,12 @@
             fsBtns.forEach(b => b.setAttribute("aria-pressed", b.dataset.fs === String(px) ? "true" : "false"));
         }
         fsBtns.forEach(b => b.addEventListener("click", () => {
-            localStorage.setItem("svil-fs", b.dataset.fs);
+            try { localStorage.setItem("svil-fs", b.dataset.fs); } catch {}
             applyFs(Number(b.dataset.fs));
         }));
-        applyFs(Number(localStorage.getItem("svil-fs")) || 18);
+        let savedSize;
+        try { savedSize = localStorage.getItem("svil-fs"); } catch {}
+        applyFs([16, 18, 20].includes(Number(savedSize)) ? Number(savedSize) : 18);
 
         /* ── 저작권 연도 (렌더 시점) ── */
         document.getElementById("svil-year").textContent = new Date().getFullYear();
@@ -1322,7 +1321,11 @@
             location.reload();
         });
 
-        applyLang();
+        window.svilLanguage.start(lang => {
+            curLang = lang;
+            applyLang();
+            renderNotices(lastNoticeState);
+        });
         loadNotices();
         initAuth();
 

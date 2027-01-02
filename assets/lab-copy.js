@@ -678,15 +678,17 @@ window.labText=(key,lang)=>labCopy[key]?.[Math.max(0,labLanguages.indexOf(lang))
 window.applyLabCopy=lang=>document.querySelectorAll('[data-copy]').forEach(el=>el.textContent=window.labText(el.dataset.copy,lang));
 if(document.body?.classList.contains('guide-page')){
   const language=document.querySelector('#guide-lang'), size=document.querySelector('#guide-size');
-  function apply(){
-    document.documentElement.lang=language.value;
+  function apply(lang){
+    language.value=lang;
+    document.documentElement.lang=lang;
     document.documentElement.style.fontSize=size.value+'px';
-    window.applyLabCopy(language.value);
-    document.title=window.labText(document.body.dataset.guide,language.value)+' · SVIL';
+    window.applyLabCopy(lang);
+    document.title=window.labText(document.body.dataset.guide,lang)+' · SVIL';
   }
-  try{const l=localStorage.getItem('site-lang'),s=localStorage.getItem('svil-fs');if(labLanguages.includes(l))language.value=l;if(['16','18','20'].includes(s))size.value=s;}catch{}
-  for(const el of [language,size])el.addEventListener('change',()=>{apply();try{localStorage.setItem('site-lang',language.value);localStorage.setItem('svil-fs',size.value)}catch{}});
-  apply();
+  try{const s=localStorage.getItem('svil-fs');if(['16','18','20'].includes(s))size.value=s;}catch{}
+  language.addEventListener('change',()=>window.svilLanguage.choose(language.value));
+  size.addEventListener('change',()=>{apply(language.value);try{localStorage.setItem('svil-fs',size.value)}catch{}});
+  window.svilLanguage.start(apply);
 }
 
 // 공통 안내 페이지의 저작권 연도를 현재 값으로 맞춘다.
